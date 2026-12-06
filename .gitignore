@@ -1,0 +1,28 @@
+# Java / Maven (backend)
+backend/target/
+target/
+*.class
+*.log
+*.jar
+
+# Angular / Node (frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+node_modules/
+
+# IDE (IntelliJ, VS Code, Eclipse)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Secrets (never commit passwords)
+application-local.properties
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
