@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/sessions
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"event\": { \"eventId\": 1 },\r
+
+    \  \"venue\": { \"venueId\": 1 },\r
+
+    \  \"speaker\": { \"speakerId\": 1 },\r
+
+    \  \"sessionTitle\": \"\",\r
+
+    \  \"startDateTime\": \"2026-12-10T16:00:00\",\r
+
+    \  \"endDateTime\": \"2026-12-10T14:00:00\",\r
+
+    \  \"sessionCapacity\": 500\r
+
+    }\r\n"
+order: 5000

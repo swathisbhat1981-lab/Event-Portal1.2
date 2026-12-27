@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/sessions/7
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"event\": { \"eventId\": 1 },\r
+
+    \  \"venue\": { \"venueId\": 1 },\r
+
+    \  \"speaker\": { \"speakerId\": 1 },\r
+
+    \  \"sessionTitle\": \"Postman Deep Dive\",\r
+
+    \  \"startDateTime\": \"2026-12-10T10:00:00\",\r
+
+    \  \"endDateTime\": \"2026-12-10T11:30:00\",\r
+
+    \  \"sessionCapacity\": 40\r
+
+    }\r\n"
+order: 3000

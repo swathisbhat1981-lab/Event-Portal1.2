@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8080/api/events/6
+method: PUT
+body:
+  type: json
+  content: '{"speakerName":"Kiran Deshmukh","organisation":"CloudScale India","email":"kiran.d@example.com","phone":"9876509999","expertise":"Cloud Architecture"}'
+order: 4000

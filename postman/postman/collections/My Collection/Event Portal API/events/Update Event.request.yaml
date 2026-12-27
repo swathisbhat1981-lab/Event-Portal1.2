@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/events/6
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"eventCode\": \"EVT004\",\r
+
+    \    \"eventName\": \"API Testing Day\",\r
+
+    \    \"eventType\": \"Workshop\",\r
+
+    \    \"startDate\": \"2026-12-20\",\r
+
+    \    \"endDate\": \"2026-12-20\",\r
+
+    \    \"description\": null,\r
+
+    \    \"eventStatus\": \"PLANNED\"\r
+
+    \  }"
+order: 3000

@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:8080/api/venues/5
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"venueCode\": \"V-POST01\",\r
+
+    \  \"venueName\": \"Postman Test Hall\",\r
+
+    \  \"address\": \"12 MG Road\",\r
+
+    \  \"city\": \"Bengaluru\",\r
+
+    \  \"capacity\": 250,\r
+
+    \  \"facilities\": \"Projector, WiFi\"\r
+
+    }"
+order: 5000

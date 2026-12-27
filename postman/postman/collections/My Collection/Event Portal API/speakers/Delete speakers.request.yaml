@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8080/api/speakers/5
+method: DELETE
+order: 6000

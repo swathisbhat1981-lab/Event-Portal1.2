@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/sessions
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"event\": { \"eventId\": 1 },\r
+
+    \  \"venue\": { \"venueId\": 1 },\r
+
+    \  \"speaker\": { \"speakerId\": 1 },\r
+
+    \  \"sessionTitle\": \"Overlapping Session\",\r
+
+    \  \"startDateTime\": \"2026-12-10T15:00:00\",\r
+
+    \  \"endDateTime\": \"2026-12-10T16:30:00\",\r
+
+    \  \"sessionCapacity\": 50\r
+
+    }\r\n"
+order: 4000
