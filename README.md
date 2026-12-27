@@ -142,7 +142,7 @@ No passwords, tokens or personal data are stored in this repository.
 
 | Member | USN / Register No. |
 |---|---|
-| Pallavi T V | *add USN* |
+| Pallavi T V | 1BM25CD068|
 | Shraddha H | 1BM25CD100 |
 | Swathi Satish Bhat | 1BM25CD112 |
 | Thrisha | 1BM25CD116 |
